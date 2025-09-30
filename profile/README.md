@@ -8,7 +8,7 @@
 <img src="https://github.com/user-attachments/assets/3d932396-4c77-44b0-b0c3-dee009c80d4c" width="150"/>
 
 
-## Member
+## MEMBER
 | 김민지<br/>([@minjiwkim](https://github.com/minjiwkim)) | 김예지<br/>([@yezixx](https://github.com/yezixx)) | 신예진<br/>([@shinyj0](https://github.com/shinyj0)) |
 | :---: | :---: | :---: |
 | <img width="100" alt="Image" src="https://github.com/user-attachments/assets/4ddbab6f-b7aa-4eeb-a1a7-f3ca8e9ee4e4" /> | <img width="100" src="https://avatars.githubusercontent.com/u/102747968?v=4"/> | <img width="100" src="https://avatars.githubusercontent.com/u/108514552?s=96&v=4"/> |
