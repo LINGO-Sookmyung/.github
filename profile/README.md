@@ -1,11 +1,11 @@
 # LINGO 
 공증문서 번역, 문서 변환 및 관리 과정을 자동화하는 Android 기반 애플리케이션 서비스입니다. 
 
-<img src="https://github.com/user-attachments/assets/78b91bb3-b44e-4483-a786-2ba8f1d67cbb" width="180"/>
-<img src="https://github.com/user-attachments/assets/b5187bb1-0f2b-4715-b9df-5ff9ccaccf24" width="180"/>
-<img src="https://github.com/user-attachments/assets/3426da3d-e9ce-4d4b-8244-679a1d25be8f" width="180"/>
-<img src="https://github.com/user-attachments/assets/a1120e3b-3006-4639-9ed7-538751a35200" width="180"/>
-<img src="https://github.com/user-attachments/assets/3d932396-4c77-44b0-b0c3-dee009c80d4c" width="180"/>
+<img src="https://github.com/user-attachments/assets/78b91bb3-b44e-4483-a786-2ba8f1d67cbb" width="170"/>
+<img src="https://github.com/user-attachments/assets/b5187bb1-0f2b-4715-b9df-5ff9ccaccf24" width="170"/>
+<img src="https://github.com/user-attachments/assets/3426da3d-e9ce-4d4b-8244-679a1d25be8f" width="170"/>
+<img src="https://github.com/user-attachments/assets/a1120e3b-3006-4639-9ed7-538751a35200" width="170"/>
+<img src="https://github.com/user-attachments/assets/3d932396-4c77-44b0-b0c3-dee009c80d4c" width="170"/>
 
 
 ## Member
