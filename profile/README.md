@@ -25,3 +25,12 @@
 ## SUPPORTED DOCUMENTS & LANGUAGES
 - 문서 종류: 가족관계증명서, 재학증명서, 부동산등기부등본(건물)
 - 번역 언어: 영어, 일본어, 중국어, 베트남어
+
+
+## INSTALLATION & SETUP
+1. LINGO_FE 저장소를 클론합니다.
+   ```bash
+   git clone https://github.com/LINGO-Sookmyung/LINGO_FE.git
+   ```
+2. Android Studio에서 프로젝트를 엽니다.
+3. 에뮬레이터 또는 실제 기기에서 빌드 후 실행합니다.
